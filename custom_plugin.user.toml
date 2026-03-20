@@ -1,0 +1,45 @@
+# ============================================
+# Typora 终端插件配置文件
+# ============================================
+
+[openTerminal]
+# 插件名称(显示在右键菜单中)
+name = "打开终端"
+
+# 是否启用插件
+enable = true
+
+# 是否在菜单中隐藏
+hide = false
+
+# 菜单排序(数值越大越靠后)
+order = 100
+
+# 快捷键(可自定义)
+hotkey = "ctrl+`"
+
+# ============================================
+# 终端配置
+# ============================================
+
+# macOS 终端选择
+# 可选值: "Terminal"(默认), "iTerm", "Warp", "Alacritty", "kitty"
+terminal_macos = "Terminal"
+
+# Windows 终端选择
+# 可选值: "cmd"(默认), "powershell", "wt"(Windows Terminal)
+terminal_windows = "cmd"
+
+# Linux 终端选择
+# 可选值: "gnome-terminal"(默认), "konsole", "xfce4-terminal", "terminator", "xterm"
+terminal_linux = "gnome-terminal"
+
+# ============================================
+# 高级配置
+# ============================================
+
+# 是否显示通知消息
+show_notification = true
+
+# 通知持续时间(毫秒)
+notification_duration = 2000
